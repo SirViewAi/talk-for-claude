@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleIdentifier</key>
+	<string>io.github.sirviewai.jarvis</string>
+	<key>CFBundleName</key>
+	<string>Jarvis</string>
+	<key>CFBundleExecutable</key>
+	<string>Jarvis</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.1.0</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>tr</string>
+	<key>CFBundleLocalizations</key>
+	<array>
+		<string>tr</string>
+	</array>
+	<key>LSMinimumSystemVersion</key>
+	<string>26.0</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Jarvis seni duyabilsin diye. Konuşman bu Mac'te yazıya çevrilir, ses kaydı hiçbir yere gönderilmez.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Söylediklerini bu Mac'te yazıya çevirmek için.</string>
+</dict>
+</plist>
